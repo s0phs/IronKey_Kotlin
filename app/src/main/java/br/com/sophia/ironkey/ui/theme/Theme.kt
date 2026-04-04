@@ -18,6 +18,7 @@ private val DarkColorScheme = darkColorScheme(
     onBackground = onBackgroundDark,
     onSurfaceVariant = onSurfaceDark,
 )
+
 private val LightColorScheme = lightColorScheme(
     primary = primaryLight,
     onPrimary = onPrimaryLight,
@@ -26,10 +27,10 @@ private val LightColorScheme = lightColorScheme(
     onSurfaceVariant = onSurfaceLight,
 )
 
+
 @Composable
 fun IronKeyTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
-    // Dynamic color is available on Android 12+
     dynamicColor: Boolean = false,
     content: @Composable () -> Unit
 ) {
